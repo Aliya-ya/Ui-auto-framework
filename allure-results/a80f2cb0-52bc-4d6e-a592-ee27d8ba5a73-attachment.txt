@@ -1,0 +1,3 @@
+   用户名: test_user@example.com, 密码: correct_password, 验证码: 9999, 预期: 错误验证码
+检测到 layui 信息弹窗，正在处理...
+已点击确定按钮关闭弹窗
