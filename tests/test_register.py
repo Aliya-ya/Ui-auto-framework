@@ -7,6 +7,7 @@ from data.register_data import RegistertestData
 class TestRegister:
     """注册测试"""
 
+    @allure.step("注册操作")
     @pytest.mark.parametrize("test_data", RegistertestData.get_all_test_cases())
     def test_register_all_cases(self, register_page, test_data):
         """测试所有注册场景"""

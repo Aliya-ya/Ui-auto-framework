@@ -4,6 +4,7 @@ from data.login_data import TestData
 
 class TestLogin:
 
+    @allure.step("登录操作")
     @pytest.mark.parametrize("test_data", [
         TestData.SUCCESS_LOGIN,
         TestData.INVALID_CREDENTIALS,
